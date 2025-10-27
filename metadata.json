@@ -1,0 +1,5 @@
+{
+  "name": "AI Face Detector",
+  "description": "一個可以分辨 AI 生成人臉和真人臉部的應用程式。",
+  "requestFramePermissions": []
+}
